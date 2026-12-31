@@ -6,11 +6,13 @@ UI/UX, product and web designer in Dhaka, Bangladesh. Since 2014: 1500+ projects
 
 ## ashikuOS
 
-[![ashikuOS desktop](https://raw.githubusercontent.com/Ashiku67/ashikuOS/main/docs/desktop.png)](https://github.com/Ashiku67/ashikuOS)
+[![ashikuOS in motion](https://raw.githubusercontent.com/Ashiku67/ashikuOS/main/docs/demo.webp)](https://github.com/Ashiku67/ashikuOS)
 
 A macOS-style desktop for Windows 10 and 11: menu bar, Dock, Finder, Preview, Launchpad, Spotlight and widgets. Free and open source.
 
-**[Download](https://github.com/Ashiku67/ashikuOS/releases/latest)** · [See the project](https://github.com/Ashiku67/ashikuOS)
+<a href="https://github.com/Ashiku67/ashikuOS/releases/latest/download/ashikuOS-Setup.exe"><img src="https://raw.githubusercontent.com/Ashiku67/ashikuOS/main/docs/download.png" height="52" alt="Download ashikuOS for Windows"></a>
+
+[See the project](https://github.com/Ashiku67/ashikuOS)
 
 ## More projects
 
